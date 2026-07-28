@@ -1,0 +1,551 @@
+[
+    {
+        "time": 0,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 1,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 1,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 1,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 2,
+        "counts": {
+            "Mobil": 1,
+            "Motor": 2,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 3,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 1,
+            "Bus": 1,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 4,
+        "counts": {
+            "Mobil": 4,
+            "Motor": 2,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 5,
+        "counts": {
+            "Mobil": 4,
+            "Motor": 2,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 6,
+        "counts": {
+            "Mobil": 4,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 7,
+        "counts": {
+            "Mobil": 5,
+            "Motor": 1,
+            "Bus": 2,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 8,
+        "counts": {
+            "Mobil": 5,
+            "Motor": 0,
+            "Bus": 1,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 9,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 10,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 1,
+            "Bus": 0,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 11,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 1,
+            "Bus": 1,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 12,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 1,
+            "Bus": 1,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 13,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 0,
+            "Bus": 1,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 14,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 15,
+        "counts": {
+            "Mobil": 1,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 16,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 0,
+            "Bus": 1,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 17,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 0,
+            "Bus": 2,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 18,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 0,
+            "Bus": 1,
+            "Truk": 2
+        }
+    },
+    {
+        "time": 19,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 0,
+            "Bus": 1,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 20,
+        "counts": {
+            "Mobil": 1,
+            "Motor": 1,
+            "Bus": 0,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 21,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 22,
+        "counts": {
+            "Mobil": 1,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 23,
+        "counts": {
+            "Mobil": 1,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 24,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 25,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 26,
+        "counts": {
+            "Mobil": 1,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 27,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 28,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 29,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 30,
+        "counts": {
+            "Mobil": 1,
+            "Motor": 0,
+            "Bus": 1,
+            "Truk": 3
+        }
+    },
+    {
+        "time": 31,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 0,
+            "Bus": 2,
+            "Truk": 2
+        }
+    },
+    {
+        "time": 32,
+        "counts": {
+            "Mobil": 4,
+            "Motor": 0,
+            "Bus": 1,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 33,
+        "counts": {
+            "Mobil": 4,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 34,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 35,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 1,
+            "Bus": 1,
+            "Truk": 2
+        }
+    },
+    {
+        "time": 36,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 1,
+            "Bus": 1,
+            "Truk": 2
+        }
+    },
+    {
+        "time": 37,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 1,
+            "Bus": 1,
+            "Truk": 6
+        }
+    },
+    {
+        "time": 38,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 1,
+            "Bus": 3,
+            "Truk": 6
+        }
+    },
+    {
+        "time": 39,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 1,
+            "Bus": 5,
+            "Truk": 5
+        }
+    },
+    {
+        "time": 40,
+        "counts": {
+            "Mobil": 5,
+            "Motor": 0,
+            "Bus": 2,
+            "Truk": 4
+        }
+    },
+    {
+        "time": 41,
+        "counts": {
+            "Mobil": 7,
+            "Motor": 2,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 42,
+        "counts": {
+            "Mobil": 8,
+            "Motor": 1,
+            "Bus": 1,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 43,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 0,
+            "Bus": 1,
+            "Truk": 2
+        }
+    },
+    {
+        "time": 44,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 0,
+            "Bus": 1,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 45,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 0,
+            "Bus": 1,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 46,
+        "counts": {
+            "Mobil": 1,
+            "Motor": 0,
+            "Bus": 2,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 47,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 0,
+            "Bus": 1,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 48,
+        "counts": {
+            "Mobil": 0,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 49,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 1,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 50,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 51,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 52,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 53,
+        "counts": {
+            "Mobil": 2,
+            "Motor": 1,
+            "Bus": 0,
+            "Truk": 1
+        }
+    },
+    {
+        "time": 54,
+        "counts": {
+            "Mobil": 1,
+            "Motor": 2,
+            "Bus": 0,
+            "Truk": 0
+        }
+    },
+    {
+        "time": 55,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 1,
+            "Bus": 1,
+            "Truk": 3
+        }
+    },
+    {
+        "time": 56,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 0,
+            "Bus": 1,
+            "Truk": 4
+        }
+    },
+    {
+        "time": 57,
+        "counts": {
+            "Mobil": 3,
+            "Motor": 0,
+            "Bus": 1,
+            "Truk": 4
+        }
+    },
+    {
+        "time": 58,
+        "counts": {
+            "Mobil": 5,
+            "Motor": 0,
+            "Bus": 2,
+            "Truk": 2
+        }
+    },
+    {
+        "time": 59,
+        "counts": {
+            "Mobil": 7,
+            "Motor": 0,
+            "Bus": 2,
+            "Truk": 2
+        }
+    },
+    {
+        "time": 60,
+        "counts": {
+            "Mobil": 5,
+            "Motor": 0,
+            "Bus": 0,
+            "Truk": 1
+        }
+    }
+]

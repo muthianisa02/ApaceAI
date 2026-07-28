@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APACE AI - Intelligent Transportation System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <i class="fa-solid fa-satellite-dish logo-icon"></i>
+                <div class="logo-text">
+                    <h1>APACE AI</h1>
+                    <p>Transportation System</p>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-page="dashboard">
+                    <i class="fa-solid fa-border-all"></i> Dashboard
+                </a>
+                <a href="#" class="nav-item" data-page="cameras">
+                    <i class="fa-solid fa-video"></i> Live Cameras
+                </a>
+                <a href="#" class="nav-item" data-page="analytics">
+                    <i class="fa-solid fa-chart-line"></i> Analytics
+                </a>
+                <a href="#" class="nav-item" data-page="heatmap">
+                    <i class="fa-solid fa-map-location-dot"></i> Heatmap
+                </a>
+                <a href="#" class="nav-item" data-page="settings">
+                    <i class="fa-solid fa-gear"></i> Settings
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <span class="pulse"></span> System Online
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Topbar -->
+            <header class="topbar">
+                <div class="page-title" id="page-title">
+                    <i class="fa-solid fa-border-all"></i>
+                    <span>Dashboard</span>
+                </div>
+                <div class="user-profile">
+                    <div class="notification"><i class="fa-regular fa-bell"></i><span class="badge">3</span></div>
+                    <div class="avatar"><img src="https://ui-avatars.com/api/?name=Admin+UAS&background=ec4899&color=fff" alt="Admin"></div>
+                    <span class="user-name">Admin Demak</span>
+                </div>
+            </header>
+
+            <!-- ══════════ PAGE: DASHBOARD ══════════ -->
+            <div class="page active" id="page-dashboard">
+                <div class="dashboard-grid">
+                    <div class="video-section card glass">
+                        <div class="card-header">
+                            <h2><i class="fa-solid fa-camera"></i> CAM-DMK-01 (Jl. Pantura Sayung Demak)</h2>
+                            <div class="badge-live">LIVE</div>
+                        </div>
+                        <div class="video-container">
+                            <video id="cctvVideo" controls autoplay muted>
+                                <source src="processed_web.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+                    <div class="stats-section">
+                        <div class="stat-card glass border-green">
+                            <div class="stat-icon bg-green"><i class="fa-solid fa-car-side"></i></div>
+                            <div class="stat-info">
+                                <h3>Mobil (Car)</h3>
+                                <p id="count-mobil" class="stat-value">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-card glass border-orange">
+                            <div class="stat-icon bg-orange"><i class="fa-solid fa-motorcycle"></i></div>
+                            <div class="stat-info">
+                                <h3>Sepeda Motor</h3>
+                                <p id="count-motor" class="stat-value">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-card glass border-blue">
+                            <div class="stat-icon bg-blue"><i class="fa-solid fa-bus"></i></div>
+                            <div class="stat-info">
+                                <h3>Bus</h3>
+                                <p id="count-bus" class="stat-value">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-card glass border-purple">
+                            <div class="stat-icon bg-purple"><i class="fa-solid fa-truck"></i></div>
+                            <div class="stat-info">
+                                <h3>Truk (Truck)</h3>
+                                <p id="count-truk" class="stat-value">0</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chart-section card glass">
+                        <div class="card-header">
+                            <h2><i class="fa-solid fa-chart-area"></i> Traffic Volume Trend</h2>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="trafficChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════ PAGE: LIVE CAMERAS ══════════ -->
+            <div class="page" id="page-cameras">
+                <div class="cameras-grid">
+                    <div class="cam-card card glass active-cam">
+                        <div class="cam-header">
+                            <span class="cam-id">CAM-DMK-01</span>
+                            <span class="badge-live">LIVE</span>
+                        </div>
+                        <div class="cam-video-wrap">
+                            <video autoplay muted loop>
+                                <source src="processed_web.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <p class="cam-label"><i class="fa-solid fa-location-dot"></i> Jl. Pantura Sayung Demak</p>
+                    </div>
+                    <div class="cam-card card glass offline">
+                        <div class="cam-header">
+                            <span class="cam-id">CAM-DMK-02</span>
+                            <span class="badge-offline">OFFLINE</span>
+                        </div>
+                        <div class="cam-placeholder">
+                            <i class="fa-solid fa-video-slash"></i>
+                            <p>No Signal</p>
+                        </div>
+                        <p class="cam-label"><i class="fa-solid fa-location-dot"></i> Jl. Demak - Semarang KM 4</p>
+                    </div>
+                    <div class="cam-card card glass offline">
+                        <div class="cam-header">
+                            <span class="cam-id">CAM-DMK-03</span>
+                            <span class="badge-offline">OFFLINE</span>
+                        </div>
+                        <div class="cam-placeholder">
+                            <i class="fa-solid fa-video-slash"></i>
+                            <p>No Signal</p>
+                        </div>
+                        <p class="cam-label"><i class="fa-solid fa-location-dot"></i> Simpang Sayung Barat</p>
+                    </div>
+                    <div class="cam-card card glass offline">
+                        <div class="cam-header">
+                            <span class="cam-id">CAM-DMK-04</span>
+                            <span class="badge-offline">OFFLINE</span>
+                        </div>
+                        <div class="cam-placeholder">
+                            <i class="fa-solid fa-video-slash"></i>
+                            <p>No Signal</p>
+                        </div>
+                        <p class="cam-label"><i class="fa-solid fa-location-dot"></i> Jl. Raya Demak Timur</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════ PAGE: ANALYTICS ══════════ -->
+            <div class="page" id="page-analytics">
+                <div class="analytics-grid">
+                    <div class="card glass analytics-summary">
+                        <div class="card-header"><h2><i class="fa-solid fa-cars"></i> Ringkasan Total Deteksi (60 detik)</h2></div>
+                        <div class="summary-stats">
+                            <div class="summary-item"><span class="s-label">Total Deteksi</span><span class="s-value pink">609</span></div>
+                            <div class="summary-item"><span class="s-label">Sepeda Motor</span><span class="s-value">564 <small>(92%)</small></span></div>
+                            <div class="summary-item"><span class="s-label">Mobil</span><span class="s-value">43 <small>(7%)</small></span></div>
+                            <div class="summary-item"><span class="s-label">Bus & Truk</span><span class="s-value">2 <small>(0.3%)</small></span></div>
+                        </div>
+                    </div>
+                    <div class="card glass">
+                        <div class="card-header"><h2><i class="fa-solid fa-chart-pie"></i> Distribusi Kendaraan</h2></div>
+                        <div class="chart-container"><canvas id="donutChart"></canvas></div>
+                    </div>
+                    <div class="card glass span-full">
+                        <div class="card-header"><h2><i class="fa-solid fa-chart-bar"></i> Model Performance Metrics (YOLOv8m)</h2></div>
+                        <div class="chart-container"><canvas id="barChart"></canvas></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════ PAGE: HEATMAP ══════════ -->
+            <div class="page" id="page-heatmap">
+                <div class="heatmap-wrapper card glass">
+                    <div class="card-header">
+                        <h2><i class="fa-solid fa-fire"></i> Traffic Density Heatmap — Jl. Pantura Sayung Demak</h2>
+                    </div>
+                    <div class="heatmap-area">
+                        <div class="road-visual">
+                            <div class="road-lane">
+                                <div class="heat-bar" style="--h:85%"><span>Motor</span></div>
+                                <div class="heat-bar low" style="--h:15%"><span>Mobil</span></div>
+                                <div class="heat-bar very-low" style="--h:3%"><span>Bus</span></div>
+                                <div class="heat-bar very-low" style="--h:3%"><span>Truk</span></div>
+                            </div>
+                            <div class="heatmap-legend">
+                                <div class="legend-gradient"></div>
+                                <div class="legend-labels">
+                                    <span>Padat</span>
+                                    <span>Sedang</span>
+                                    <span>Sepi</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="heatmap-info">
+                            <div class="info-card glass">
+                                <i class="fa-solid fa-triangle-exclamation" style="color: #f97316"></i>
+                                <div>
+                                    <strong>Kepadatan Tinggi</strong>
+                                    <p>Sepeda motor mendominasi 92% arus lalu lintas</p>
+                                </div>
+                            </div>
+                            <div class="info-card glass">
+                                <i class="fa-solid fa-circle-check" style="color: #22c55e"></i>
+                                <div>
+                                    <strong>Arus Normal</strong>
+                                    <p>Tidak terdeteksi kemacetan selama periode observasi</p>
+                                </div>
+                            </div>
+                            <div class="info-card glass">
+                                <i class="fa-solid fa-clock" style="color: #f9a8d4"></i>
+                                <div>
+                                    <strong>Durasi Observasi</strong>
+                                    <p>60 detik — 1500 frame dianalisis</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════ PAGE: SETTINGS ══════════ -->
+            <div class="page" id="page-settings">
+                <div class="settings-grid">
+                    <div class="card glass settings-card">
+                        <div class="card-header"><h2><i class="fa-solid fa-robot"></i> Konfigurasi Model AI</h2></div>
+                        <div class="settings-body">
+                            <div class="setting-item">
+                                <label>Model Versi</label>
+                                <select><option selected>YOLOv8m (Medium) — Aktif</option><option>YOLOv8n (Nano)</option><option>YOLOv8l (Large)</option></select>
+                            </div>
+                            <div class="setting-item">
+                                <label>Confidence Threshold</label>
+                                <input type="range" min="10" max="90" value="30" class="slider">
+                                <span class="slider-val">30%</span>
+                            </div>
+                            <div class="setting-item">
+                                <label>Kelas Target</label>
+                                <div class="checkbox-group">
+                                    <label><input type="checkbox" checked> Mobil</label>
+                                    <label><input type="checkbox" checked> Motor</label>
+                                    <label><input type="checkbox" checked> Bus</label>
+                                    <label><input type="checkbox" checked> Truk</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card glass settings-card">
+                        <div class="card-header"><h2><i class="fa-solid fa-video"></i> Konfigurasi Kamera</h2></div>
+                        <div class="settings-body">
+                            <div class="setting-item">
+                                <label>ID Kamera Aktif</label>
+                                <input type="text" value="CAM-DMK-01" class="input-field">
+                            </div>
+                            <div class="setting-item">
+                                <label>Lokasi</label>
+                                <input type="text" value="Jl. Pantura Sayung Demak" class="input-field">
+                            </div>
+                            <div class="setting-item">
+                                <label>Durasi Rekam (detik)</label>
+                                <input type="number" value="60" class="input-field">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card glass settings-card span-full">
+                        <div class="card-header"><h2><i class="fa-solid fa-circle-info"></i> Informasi Sistem</h2></div>
+                        <div class="settings-body info-grid">
+                            <div class="info-row"><span>Model</span><strong>YOLOv8m (Ultralytics)</strong></div>
+                            <div class="info-row"><span>Dataset Pelatihan</span><strong>COCO 80 Classes</strong></div>
+                            <div class="info-row"><span>Framework</span><strong>Python 3 + OpenCV</strong></div>
+                            <div class="info-row"><span>Frontend</span><strong>HTML5 / CSS3 / Vanilla JS</strong></div>
+                            <div class="info-row"><span>Status Sistem</span><strong style="color:var(--color-green)">● Online</strong></div>
+                            <div class="info-row"><span>Versi Aplikasi</span><strong>v1.0.0 — UAS 2026</strong></div>
+                        </div>
+                    </div>
+                    <div class="settings-save-row span-full">
+                        <button class="btn-save"><i class="fa-solid fa-floppy-disk"></i> Simpan Pengaturan</button>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
